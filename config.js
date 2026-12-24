@@ -32,7 +32,7 @@ window.NOEL = {
   envelopeWord: 'Merry',
   letterTitle: 'Merry Christmas',
   // xuống dòng trong thư: dùng \n
-  letterBody: 'Hôm nay 24/12\nlà ngày lễ Giáng Sinh có chút hơi lạnh,\nnhớ mặc áo ấm vào nhé.\nChúc cậu một mùa Giáng Sinh an lành ấm áp, ngập trần yêu thương cùng những điều hạnh phúc nhất, luôn nở nụ cười trên môi, và mong rằng những thứ tốt đẹp nhất trên đời sẽ đến với cậu.',
+  letterBody: 'Hôm nay 24/12\nlà ngày lễ Giáng Sinh có chút hơi lạnh,\nnhớ mặc áo ấm vào nhé.\nChúc cậu một mùa Giáng Sinh an lành ấm áp, ngập tràn yêu thương cùng những điều hạnh phúc nhất, luôn nở nụ cười trên môi, và mong rằng những thứ tốt đẹp nhất trên đời sẽ đến với cậu.',
   signature: 'Tài',
   stampText: 'Lê Anh Tuấn Tài' // chữ trên con tem ở góc lá thư (muốn tự xuống dòng thì dùng \n)
 };
