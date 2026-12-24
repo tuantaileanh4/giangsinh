@@ -853,7 +853,7 @@ const Music = (() => { // nhạc nền: phát ngay khi mở trang; trình duyệ
   const playing = () => on && (synth ? Synth.on : (a && !a.paused));
   const sync = () => {
     btn.classList.toggle('playing', playing());
-    hint.classList.toggle('show', on && armed && !playing());
+    if (hint) hint.classList.toggle('show', on && armed && !playing());
   };
   if (C.music) {
     a = document.createElement('audio');
@@ -928,7 +928,7 @@ function start(data) {
   if (!Music.userOff) Music.start(); // nhạc vào ngay khi mở trang (nếu trình duyệt cho)
   // Màn "Chạm để mở quà": trình duyệt cấm phát nhạc khi chưa chạm, nên chạm vào quà là bật nhạc rồi mới tới màn nhập pass.
   const intro = $('#intro');
-  if (C.intro === false || (data && data.scene === 'gallery')) intro.classList.add('gone');
+  if (C.intro === false || (data && data.scene === 'gallery')) intro.classList.add('out', 'gone'); // tắt màn mở quà
   else {
     if (C.introText) $('#introText').textContent = C.introText;
     let done = false;

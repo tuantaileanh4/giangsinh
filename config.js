@@ -24,7 +24,7 @@ window.NOEL = {
   lockImage: 'images/khoa.jpg', // ảnh ở màn nhập pass (bỏ trống thì lấy ảnh lockPhoto trong danh sách)
   lockPhoto: 0, // ảnh hiện ở màn nhập pass (số thứ tự trong danh sách, bắt đầu từ 0)
 
-  intro: true,                  // màn "Chạm để mở quà" trước màn nhập pass (để nhạc vào từ đầu)
+  intro: false,                 // màn "Chạm để mở quà" trước màn nhập pass (để nhạc vào từ đầu)
   introText: 'Chạm để mở quà',
   music: 'audio/nhac.mp3', // nhạc nền (bỏ trống thì dùng nhạc Jingle Bells tự tạo)
   musicVolume: 0.8,        // âm lượng 0 → 1
@@ -32,7 +32,7 @@ window.NOEL = {
   envelopeWord: 'Merry',
   letterTitle: 'Merry Christmas',
   // xuống dòng trong thư: dùng \n
-  letterBody: 'Hôm nay 24/12\nlà ngày lễ Giáng Sinh có chút hơi lạnh,\nnhớ mặc áo ấm vào nhé.\nChúc cậu một mùa Giáng Sinh an lành ấm áp, ngập tràn yêu thương cùng những điều hạnh phúc nhất, luôn nở nụ cười trên môi, và mong rằng những thứ tốt đẹp nhất trên đời sẽ đến với cậu.',
+  letterBody: 'Hôm nay 24/12\nlà ngày lễ Giáng Sinh có chút hơi lạnh,\nnhớ mặc áo ấm vào nhé.\nChúc cậu một mùa Giáng Sinh an lành ấm áp, ngập trần yêu thương cùng những điều hạnh phúc nhất, luôn nở nụ cười trên môi, và mong rằng những thứ tốt đẹp nhất trên đời sẽ đến với cậu.',
   signature: 'Tài',
   stampText: 'Lê Anh Tuấn Tài' // chữ trên con tem ở góc lá thư (muốn tự xuống dòng thì dùng \n)
 };
