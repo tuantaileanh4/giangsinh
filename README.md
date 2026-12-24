@@ -1,2 +1,0 @@
-# giangsinh
-kj
